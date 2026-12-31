@@ -14,4 +14,4 @@ Audit supply chain (blood-scanner, SARIF) · tests property-based · fuzzing ave
 
 ## En cours
 
-- Suivi des contributions upstream en attente de réponse (#13756 / #376 / #117 / #3980)
+- PR [#123](https://github.com/hashgraph-online/blood-scanner/pull/123) sur blood-scanner : extension de `CREDENTIAL_FILE_COMMITTED` à `.pypirc` et `.docker/config.json` (ruleset 2.10.0), précédée d'une matrice de couverture mesurée · suivi des issues upstream (#13756 / #376 / #117 / #3980)
